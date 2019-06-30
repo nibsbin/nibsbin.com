@@ -12,8 +12,8 @@ prose:
     _posts:
       - name: "layout"
         field:
-          element: "hidden"
-          value: "blog"
+          #element: "hidden"
+          value: "post"
       - name: "tags"
         field:
           element: "multiselect"
