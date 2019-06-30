@@ -12,8 +12,16 @@ prose:
     _posts:
       - name: "layout"
         field:
-          #element: "hidden"
+          element: "label"
           value: "post"
+      - name: "title"
+        field:
+          element: "label"
+          value: "enter title"
+      - name: "subtitle"
+        field:
+          element: "label"
+          value: "enter subtitle"
       - name: "tags"
         field:
           element: "multiselect"
@@ -22,19 +30,14 @@ prose:
           options:
             - name: oscp
               value: OSCP
-
             - name: programming-scripting
               value: Programming-Scripting
-              
             - name: exploit
               value: Exploit
-              
             - name: web
               value: Web
-              
             - name: lifestyle
               value: Lifestyle
-
             - name: random
               value: Random
   
