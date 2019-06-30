@@ -7,7 +7,6 @@ categories:
   - design
   - tool
 published: true
-tags: ''
 ---
 Hello World!
 
