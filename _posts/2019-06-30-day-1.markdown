@@ -6,9 +6,6 @@ tags:
   - Lifestyle
 subtitle: 'It''s your boy, just one of the guys down here'
 date: '2019-06-29 20:57'
-categories:
-  - design
-  - tool
 ---
 Today is go day. I had started fasting early Friday afternoon; this morning, I broke it with the most delicious apple and bread. By 10:00am, I finished my workout, enjoyed wasabi poke for breakfast, and secured the standing table at Starbucks (my roommate moved out with his WiFi last week). Today is GO DAY.
 
