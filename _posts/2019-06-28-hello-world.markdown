@@ -21,7 +21,9 @@ My name is John. I'm new to hacking and hope to improve over the next few months
 
 I recently traveled to San Antonio to compete in the [24 AF Cyber Competition](https://www.jbsa.mil/News/News/Article/1873245/24th-air-force-hosts-naf-wide-cyber-competition/). The competition followed the Cyber Panoply format: compromise servers, serve your flag, and defend. My team and I desparately scrambled to learn Kali Linux. By the end, we owned two servers and scored a total of 3 points... first place collected over 3000 points.
 
-
+<!--
+{% include image.html url="/assets/media/2019-6-29-dream-team.jpg" description="The dream team at San Antonio" %})
+-->
 
 The competition was a huge leap from my comfort zone but sparked my interest in **hacking** - this mystical realm of cryptography, warfare, and problem-solving. I enrolled in the PWK/OSCP course and dove into the wealth of information on the topic online. The first resource I hit was the [r/oscp](https://www.reddit.com/r/oscp/): I skimmed through the top posts; the following recommendations stood out to me among the mountains of advice:
 
