@@ -1,18 +1,15 @@
 # Site settings
-title: Daktilo
+title: SnpM's OSCP Blog
 description: >
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  John writes about his noob to pro journey: learning Kali Linux for the PWK/OSCP certification.
 
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "http://hitchhiker.ma" # the base hostname & protocol for your site
 
 author:
-  fullname: Motaquillah Maddane
-  googleplus: https://www.google.com/+MotaquillahMaddane
-  github: kronik3r
-  twitter: electrik_frog
+  fullname: John Pan
+  github: SnpM
+  linkedin: https://www.linkedin.com/in/jpthek9/
   # disqus: your_disqus_forum_shortname
 
 # google_analytics: 'UA-XXXXXXXX-X'
