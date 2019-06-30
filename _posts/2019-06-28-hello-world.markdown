@@ -2,12 +2,11 @@
 layout: post
 title: Hello World
 subtitle: Feel home!
-date: '2019-06-29 16:40'
+date: '2019-06-29 20:57'
 categories:
   - design
   - tool
 published: true
-tags: ''
 ---
 Hello World!
 
@@ -39,4 +38,4 @@ I also watched Hacksploit's videos that went into a variety of hacking topics. T
 
 As a starting point, I'm currently armed with tangential cyber skills, Reddit insights, and guidance of seasoned hackers. Before the PWK course starts, I will continue to gather meta knowledge about the competition and familiarize myself with Kali Linux through pentesting labs; this will allow me to hit the ground running and not waste any lab time.
 
-Wish me good luck! Thanks for reading :)
+Wish me luck! Thanks for reading :)
