@@ -1,7 +1,7 @@
 prose:
   #rooturl: '_posts'
   siteurl: 'https://snpm.github.io'
-  relativeLinks: 'http://prose.github.io/starter/links.jsonp'
+  relativeLinks: 'https://snpm.github.io'
   media: 'assets/media'
   ignore:
     - index.md
@@ -12,15 +12,15 @@ prose:
     _posts:
       - name: "layout"
         field:
-          element: "label"
+          element: "text"
           value: "post"
       - name: "title"
         field:
-          element: "label"
+          element: "text"
           value: "enter title"
       - name: "subtitle"
         field:
-          element: "label"
+          element: "text"
           value: "enter subtitle"
       - name: "tags"
         field:
