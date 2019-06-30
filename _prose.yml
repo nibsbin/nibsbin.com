@@ -20,10 +20,21 @@ prose:
           label: "Add Tags"
           placeholder: "Choose Tags"
           options:
-            - name: "Apples"
-              value: "apples"
-            - name: "Bananas"
-              value: "bananas"
+            - name: oscp
+              value: OSCP
+
+            - name: programming-scripting
+              value: Programming-Scripting
+
+            - name: lifestyle
+              value: Lifestyle
+
+            - name: random
+              value: Random
+  
+- slug: web
+  name: Web
+
     _posts/static:
       - name: "layout"
         field:
