@@ -2,7 +2,13 @@
   name: OSCP
 
 - slug: programming-scripting
-  name: Programming-Scripting
+  name: Programming-scripting
+  
+- slug: exploit
+  name: Exploit
+  
+- slug: web
+  name: Web
 
 - slug: lifestyle
   name: Lifestyle
@@ -10,5 +16,3 @@
 - slug: random
   name: Random
   
-- slug: web
-  name: Web
