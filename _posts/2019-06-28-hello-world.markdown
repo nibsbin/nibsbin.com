@@ -7,6 +7,8 @@ categories:
   - design
   - tool
 published: true
+tags:
+  - OSCP
 ---
 Hello World!
 
