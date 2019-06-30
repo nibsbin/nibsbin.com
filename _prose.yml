@@ -12,15 +12,24 @@ prose:
     _posts:
       - name: "layout"
         field:
-          element: "text"
+          element: "hidden"
+          label: "Layout"
           value: "post"
+      - name: "date"
+        field:
+          element: "text"
+          label: "Datetime"
+          value: CURRENT_DATETIME
+          
       - name: "title"
         field:
           element: "text"
+          label: "Title"
           value: "enter title"
       - name: "subtitle"
         field:
           element: "text"
+          label: "Subtitle"
           value: "enter subtitle"
       - name: "tags"
         field:
