@@ -32,8 +32,8 @@ prose:
             - name: random
               value: Random
   
-- slug: web
-  name: Web
+            - name: web
+              value: Web
 
     _posts/static:
       - name: "layout"
