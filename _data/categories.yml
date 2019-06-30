@@ -1,8 +1,14 @@
-- slug: design
-  name: Design
+- slug: oscp
+  name: OSCP
 
-- slug: tools
-  name: Tools
+- slug: programming-scripting
+  name: Programming/Scripting
 
-- slug: productivity
-  name: Productivity
+- slug: lifestyle
+  name: Lifestyle
+
+- slug: random
+  name: Random
+  
+- slug: web
+  name: Web
