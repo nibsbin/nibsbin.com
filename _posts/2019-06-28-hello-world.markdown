@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Hello World
-subtitle: Feel home!
+subtitle: 'It''s your boy, just one of the guys down here'
 date: '2019-06-29 20:57'
 categories:
   - design
