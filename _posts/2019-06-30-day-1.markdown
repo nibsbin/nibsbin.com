@@ -4,7 +4,7 @@ published: false
 tags:
   - OSCP
   - Lifestyle
-subtitle: 'We're salvagers... engineers. Not soldiers.'
+subtitle: 'We''re salvagers... engineers. Not soldiers.'
 date: '2019-06-29 20:57'
 ---
 Today is go day. I had started fasting early Friday afternoon; this morning, I broke it with the most delicious apple and bread. By 10:00am, I finished my workout, enjoyed wasabi poke for breakfast, and secured the standing table at Starbucks (my roommate moved out with his WiFi last week). Today is GO DAY.
