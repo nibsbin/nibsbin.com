@@ -1,12 +1,9 @@
 ---
-layout: post
-title: Day 1
-subtitle: 'We're salvagers... engineers. Not soldiers.'
-date: '2019-06-30 11:25'
-categories:
-  - design
-  - tool
-published: true
+layout: blog
+published: false
+tags:
+  - OSCP
+  - Lifestyle
 ---
 Today is go day. I had started fasting early Friday afternoon; this morning, I broke it with the most delicious apple and bread. By 10:00am, I finished my workout, enjoyed wasabi poke for breakfast, and secured the standing table at Starbucks (my roommate moved out with his WiFi last week). Today is GO DAY.
 
@@ -15,5 +12,3 @@ I first purchased a monthly VIP subscription on [www.hackthebox.eu]. The retired
 ```nmap -sS -sV -A 10.10.10.3 -oX scan0.xml```
 
 Then importing scan0.xml into Zenmap.
-
-
