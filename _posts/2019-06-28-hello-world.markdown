@@ -12,13 +12,13 @@ Hello World!
 
 My name is John. I'm new to hacking and hope to improve over the next few months. My goal is to earn the OSCP-PWK certification before New Year's Day 2020. Fortunately, I have foundational experience in programming, IT, and networking. My toolbet comfortably contains the following skills:
 
-<details><summary>Toolbet</summary>
+<details><summary>Toolbelt</summary>
 <p>
-  * PowerShell
-  * C#/.NET
-  * Windows (registry, firewall, NT, etc.)
-  * ADDS
-  * Basic Networking (Ports/Prot., IPV4 subnetting, NAT, etc.)
+* PowerShell
+* C#/.NET
+* Windows (registry, firewall, NT, etc.)
+* ADDS
+* Basic Networking (Ports/Prot., IPV4 subnetting, NAT, etc.)
 </p>
 </details>
 
