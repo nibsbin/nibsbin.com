@@ -25,15 +25,20 @@ prose:
 
             - name: programming-scripting
               value: Programming-Scripting
-
+              
+            - name: exploit
+              value: Exploit
+              
+            - name: web
+              value: Web
+              
             - name: lifestyle
               value: Lifestyle
 
             - name: random
               value: Random
   
-            - name: web
-              value: Web
+
 
     _posts/static:
       - name: "layout"
