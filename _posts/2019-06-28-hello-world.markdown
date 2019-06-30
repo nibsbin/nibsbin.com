@@ -12,7 +12,8 @@ Hello World!
 
 My name is John. I'm new to hacking and hope to improve over the next few months. My goal is to earn the OSCP-PWK certification before New Year's Day 2020. Fortunately, I have foundational experience in programming, IT, and networking. My toolbet comfortably contains the following
 
-<details><summary>skills:</summary>
+<details><summary>**Skills:**</summary>
+  
 * PowerShell
 * C#/.NET
 * Windows (registry, firewall, NT, etc.)
