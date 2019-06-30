@@ -1,8 +1,4 @@
 ---
-layout: blog
-published: false
----
----
 layout: post
 title: Day 1
 subtitle: 'We're salvagers... engineers. Not soldiers.'
