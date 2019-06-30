@@ -28,7 +28,6 @@ I recently traveled to San Antonio to compete in the [24 AF Cyber Competition](h
 ![The dream team at San Antonio]({{site.baseurl}}/assets/media/2019-6-29-dream-team.jpg)
 *The dream team at San Antonio*
 
-{% include image.html url="{{site.baseurl}}/assets/media/2019-6-29-dream-team.jpg" description="The dream team at San Antonio" %}
 
 The competition was a huge leap from my comfort zone but sparked my interest in **hacking** - this mystical realm of cryptography, warfare, and problem-solving. I enrolled in the PWK/OSCP course and dove into the wealth of information on the topic online. The first resource I hit was the [r/oscp](https://www.reddit.com/r/oscp/): I skimmed through the top posts; the following recommendations stood out to me among the mountains of advice:
 
