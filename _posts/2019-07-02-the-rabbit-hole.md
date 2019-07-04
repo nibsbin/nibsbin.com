@@ -2,9 +2,8 @@
 layout: post
 date: '2019-07-02 20:53 -1000'
 subtitle: enter subtitle
-published: false
+published: true
 title: The Rabbit Hole
-tags: ''
 ---
 Last Sunday evening, I fell into a rabbit hole. My original plan was to attack another host with a service vulnerability without using a walkthrough. Instead of scanning each host one-by-one, I decided to that running a mass scan against all the IPs would be more efficient. So I started to generate the list.
 
@@ -36,6 +35,6 @@ Then Hack The Box updated their machine list page, so I had to dig through the H
 
 ![]({{site.baseurl}}/assets/media/parse_machinelist.png)
 
+But as luck would have it, Hack The Box just updated their VM system to automatically expire. So I lost my window to scan all the boxes. On the bright side, I learned a bit of Bash, Sed, and Python and might be able to shave 20 minutes off on the OSCP exam.
 
-
-
+Time to get back to hacking.
