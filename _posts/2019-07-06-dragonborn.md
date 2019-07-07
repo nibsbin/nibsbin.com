@@ -42,4 +42,8 @@ Navigating here led me to an admin login page with the software version convenie
 
 ![beep_admin.png]({{site.baseurl}}/assets/media/beep_admin.png)
 
-I found a variety of vulnerabilities that could apply to FreePBX 2.8.1.4 with Searchsploit. This is where I got stuck. At this point, I still didn't understand Searchsploit - I thought it was an extension for Metasploit but it's actually a tool to search the independent [exploit-db](https://www.exploit-db.com/) database of independent tools and proof-of-concepts. I slowly 
+I found a variety of vulnerabilities that could apply to FreePBX 2.8.1.4 with Searchsploit. This is where I got stuck. At this point, I still didn't understand Searchsploit - I thought it was an extension for Metasploit but it's actually a tool to search the independent [exploit-db](https://www.exploit-db.com/) database of independent tools and proof-of-concepts. I didn't know what a local file inclusion was and the `exploits/php/webapps/40614.py` script kept returning an SSL unsupported error even when SSLVerify is disabled.
+
+
+
+Screw it, I turned to [IppSec's Beep walkthrough](https://www.youtube.com/watch?v=XJmBpOd__N8) to patch my knowledge gaps and accomplish my grind.
