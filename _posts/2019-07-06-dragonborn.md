@@ -54,5 +54,5 @@ Screw it, I turned to [IppSec's Beep walkthrough](https://www.youtube.com/watch?
 
 The video also went showed the source of vtiger's LFE. I've never done web development but the URL string fitting into the unsanitized PHP script clicked instantly. Even though I only used for the first exploit, I learned a lot from the entire video.
 
-##Overall
+## Overall
 The grind has been very fruitful so far. I don't think the boxes will feel repetitive any time soon and extra practice is very welcome. Taking down these boxes feels very similar to the dragon battles in Skyrim: I scramble around button mashing, take down the target in stages, then absorb its essence after it dies. The world of hacking is just as vast as Skyrim and the battle mechanics are sophisticated but intuitive. The graphics are much worse so I'll give it 4/7.
