@@ -34,20 +34,12 @@ So far, this is the most interesting box I can comprehend. Beep is an Elastix (P
 
 ![beep_scan.png]({{site.baseurl}}/assets/media/beep_scan.png)
 
-I didn't see any familiar services so I visited the website and ran Dirbuster.
-
-![]({{site.baseurl}}/assets/media/beep_index.png)
+I didn't see any familiar services so I visited the website and ran Dirbuster. The index had nothing interesting but Dirbuster found a subdirectory called 'Admin'.
 
 ![]({{site.baseurl}}/assets/media/beep_dirbuster.png)
 
-Interestingly, Dirbuster found a folder called `Admin`. Navigating here led me to an admin login page with the software version displayed.
+Navigating here led me to an admin login page with the software version conveniently displayed.
 
+![beep_admin.png]({{site.baseurl}}/assets/media/beep_admin.png)
 
-I found a variety of vulnerabilities with Searchsploit. This is where I got stuck. At this point, I still didn't understand Searchsploit - I thought it was an extension for Metasploit but it's actually a tool to search the independent exploit-db. 
-
-
-
-
-
-
-
+I found a variety of vulnerabilities that could apply to FreePBX 2.8.1.4 with Searchsploit. This is where I got stuck. At this point, I still didn't understand Searchsploit - I thought it was an extension for Metasploit but it's actually a tool to search the independent [exploit-db](https://www.exploit-db.com/) database of independent tools and proof-of-concepts. I slowly 
