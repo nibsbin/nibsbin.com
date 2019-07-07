@@ -30,6 +30,24 @@ I played around with php backdoors in the Cyber Shoot but never got anyhwere. De
 `msfvenom`, Metasploit's `exploit/multi/handler`, and .aspx files were unfamiliar territory for me but [IppSec's walkthrough](https://www.youtube.com/watch?v=2LNyAbroZUk) guided me through smoothly.
 
 ### Beep
-So far, this is the most interesting box I can comprehend. Beep is an Elastix server.
+So far, this is the most interesting box I can comprehend. Beep is an Elastix (PBX, email, faxing, etc.) server with a variety of attack surfaces exposed.
+
+![beep_scan.png]({{site.baseurl}}/assets/media/beep_scan.png)
+
+I didn't see any familiar services so I visited the website and ran Dirbuster.
+
+![]({{site.baseurl}}/assets/media/beep_index.png)
+
+![]({{site.baseurl}}/assets/media/beep_dirbuster.png)
+
+Interestingly, Dirbuster found a folder called `Admin`. Navigating here led me to an admin login page with the software version displayed.
+
+
+I found a variety of vulnerabilities with Searchsploit. This is where I got stuck. At this point, I still didn't understand Searchsploit - I thought it was an extension for Metasploit but it's actually a tool to search the independent exploit-db. 
+
+
+
+
+
 
 
