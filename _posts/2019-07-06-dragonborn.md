@@ -7,7 +7,7 @@ tags:
   - OSCP
   - Exploit
   - Web
-subtitle: A warrior with the body of a mortal and soul of a dragon
+subtitle: Kill well… and often
 ---
 Like many video games, learning how to hack boxes is a progressive grind. The thing I'm most starved for is experience: hours of hands-on keyboard-mashing information dump. No more rabbit holes. I'm going to work down the list of Easy boxes and use walkthroughs whenever I exhaust my limited knowledge cache.
 
