@@ -26,4 +26,9 @@ The server hosts HTTPFileServer 2.3. Searchsploit showed the following vulnerabi
 
 ![hfs_vuln.png]({{site.baseurl}}/assets/media/sinkorswim/hfs_vuln.png)
 
-T
+Score! An exploit existed in Metasploit.
+
+![hfs_metasploit.png]({{site.baseurl}}/assets/media/sinkorswim/hfs_metasploit.png)
+
+But it didn't work :(
+
