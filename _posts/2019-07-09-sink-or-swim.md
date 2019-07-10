@@ -54,7 +54,7 @@ It worked! I ran ```local_exploit_suggester``` in Metasploit but neither of the 
 
 Unfortunately, many of them were proof-of-concept. I spent several hours trying to use [Local Privilege Escalation (MS16-032) (PowerShell)](https://www.exploit-db.com/exploits/39719/) because I'm familiar with PowerShell, but did not succeed. On Monday evening, I gave up. All the tools and information were in front of me but I didn't want to "try harder" to figure out the solution myself.
 
-After Googling the solution, I discovered that other players experienced the same issue with Metasploit modules not working as expected against Optimum. I found the solution on [Raj Chandel's blog](https://www.hackingarticles.in/hack-the-box-challenge-optimum-walkthrough/): use [Microsoft Windows 8.1 (x64) - RGNOBJ Integer Overflow (MS16-098)](https://www.exploit-db.com/exploits/41020/) manually to escalate privileges; rooting with this exploit was as easy as uploading the binary then running it in my cmd shell!
+After Googling the box, I discovered that other players experienced the same issue of Metasploit modules not working as expected against Optimum. I found the solution on [Raj Chandel's blog](https://www.hackingarticles.in/hack-the-box-challenge-optimum-walkthrough/): use [Microsoft Windows 8.1 (x64) - RGNOBJ Integer Overflow (MS16-098)](https://www.exploit-db.com/exploits/41020/) manually to escalate privileges; rooting with this exploit was as easy as uploading the binary then running it in my cmd shell!
 
 ![rooting.png]({{site.baseurl}}/assets/media/sinkorswim/rooting.png)
 
