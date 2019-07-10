@@ -42,11 +42,11 @@ The next day, a n00b like me from work helped me pull off the exploit with the p
 
 ![decodedVBS.png]({{site.baseurl}}/assets/media/sinkorswim/decodedVBS.png)
 
-Then Sam did the unthinkable: he actually read the developer's comments. Soon we had a Python HTTP server ready to go on port 80 and netcat server on port 1234 - like what the comments said to do. Houston, we got a shell!
+Then Sam did the unthinkable: he actually read the developer's comments. Soon we had a Python HTTP server ready to go on port 80 and netcat server on port 1234 - like what the comments said to do. Houston, we have a shell!
 
 ![ncshell.png]({{site.baseurl}}/assets/media/sinkorswim/ncshell.png)
 
-Rooting the machine through this shell turned out to be infinitely more difficult. I didn't know where to go from a shell so I Googled for ways to upgrade to a Meterpreter session. Msfvenom generated the reverse_tcp payload but how do I run it on the machine? Thanks to [Stack Exchange](https://superuser.com/questions/25538/how-to-download-files-from-command-line-in-windows-like-wget-or-curl), I found out that certutil.exe can do the job.
+Rooting the machine through this shell turned out to be even more difficult. I didn't know where to go from a shell so I Googled for ways to upgrade to a Meterpreter session. Msfvenom generated the reverse_tcp payload but how do I run it on the machine? Thanks to [Stack Exchange](https://superuser.com/questions/25538/how-to-download-files-from-command-line-in-windows-like-wget-or-curl), I found out that certutil.exe can do the job.
 
 ![certutildownload.png]({{site.baseurl}}/assets/media/sinkorswim/certutildownload.png)
 
