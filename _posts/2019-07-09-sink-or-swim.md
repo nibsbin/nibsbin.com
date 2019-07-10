@@ -1,13 +1,13 @@
 ---
 layout: post
 date: '2019-07-09 13:11 -1000'
-published: false
+published: true
 title: Try Harder Next Time
 tags:
   - OSCP
   - Exploit
   - Web
-subtitle: Swimming and sinking
+subtitle: 'Mission failed, we''ll get ''em next time'
 ---
 I spent the last three days on one "easy" box called Optimum. This was because I lacked many hacker basics: didn't understand netcat, how to use binary or PoC exploits, or Msfvenom payloads for different PC architectures. To give an idea of how much I struggled and many things I tried, here's the folder I threw everything Optimum-related into. Note to self: work on folder organization.
 
@@ -54,10 +54,10 @@ It worked! I ran ```local_exploit_suggester``` in Metasploit but neither of the 
 
 Unfortunately, many of them were proof-of-concept. I spent several hours trying to use [Local Privilege Escalation (MS16-032) (PowerShell)](https://www.exploit-db.com/exploits/39719/) because I'm familiar with PowerShell, but did not succeed. On Monday evening, I gave up. All the tools and information were in front of me but I didn't want to "try harder" to figure out the solution myself.
 
-After Googling the box, I discovered that other players experienced the same issue of Metasploit modules not working as expected against Optimum. I found the solution on [Raj Chandel's blog](https://www.hackingarticles.in/hack-the-box-challenge-optimum-walkthrough/): use [Microsoft Windows 8.1 (x64) - RGNOBJ Integer Overflow (MS16-098)](https://www.exploit-db.com/exploits/41020/) manually to escalate privileges; rooting with this exploit was as easy as uploading the binary then running it in my cmd shell!
+After Googling the box, I discovered that other players experienced the same issue of Metasploit modules not working as expected against Optimum. I found the solution on [Raj Chandel's blog](https://www.hackingarticles.in/hack-the-box-challenge-optimum-walkthrough/): use [Microsoft Windows 8.1 (x64) - RGNOBJ Integer Overflow (MS16-098)](https://www.exploit-db.com/exploits/41020/) manually to escalate privileges; rooting with this exploit was as easy as uploading the binary then running it in a cmd shell!
 
 ![rooting.png]({{site.baseurl}}/assets/media/sinkorswim/rooting.png)
 
 --------
 
-I tried swimming on my own but ultimately, I didn't believe myself and sank into the cold embrace of ~~failure~~ walkthroughs. I feel more familiar with more of the basics - using common tools like netcat, dissecting exploit scripts, and working outside of Metasploit - but I will believe in myself more in the future. I had the solution (ms16-098) staring at me from the Windows-Exploit-Suggester output. If I tried harder and iterated down the list, I could have solved this box without the answer.
+I tried swimming on my own but ultimately, I didn't believe myself and sank into the cold embrace of ~~failure~~ walkthroughs. I learned a lot about the basics - using common tools like netcat,  deploying Msfvenom payloads, dissecting exploit scripts, and working outside of Metasploit - but I will believe in myself more in the future. I had the solution staring at me from the Windows-Exploit-Suggester output. If I tried harder and iterated down the list, I could have solved this box without the answer.
