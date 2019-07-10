@@ -34,7 +34,7 @@ But it didn't work :(.
 
 ![hfs_metasploitfail.png]({{site.baseurl}}/assets/media/hfs_metasploitfail.png)
 
-In retrospect, the exploit didn't workbecause I didn't set the local IP to my VPN address. Instead of realizing that, I decided to take the Metasploit training wheels off. I had to use a custom exploit and even understand it potentially. I dug into many exploit but eventually found the ticket. Getting `39719.py` to work was hard.
+In retrospect, the exploit didn't work because I didn't set the local IP to my VPN address. Instead of realizing that, I decided to take the Metasploit training wheels off. I had to use a custom exploit and even understand it potentially. I dug into many exploit but eventually found the ticket. Getting `39719.py` to work was hard.
 
 ![39719.py.png]({{site.baseurl}}/assets/media/sinkorswim/39719.py.png)
 
