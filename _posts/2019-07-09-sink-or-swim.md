@@ -2,12 +2,12 @@
 layout: post
 date: '2019-07-09 13:11 -1000'
 published: false
-title: Sink or Swim
+title: Try Harder Next Time
 tags:
   - OSCP
   - Exploit
   - Web
-subtitle: branching out
+subtitle: Swimming and sinking
 ---
 I spent the last three days on one "easy" box called Optimum. This was because I lacked many hacker basics: didn't understand netcat, how to use binary or PoC exploits, or Msfvenom payloads for different PC architectures. To give an idea of how much I struggled and many things I tried, here's the folder I threw everything Optimum-related into. Not to self: work on folder organization.
 
