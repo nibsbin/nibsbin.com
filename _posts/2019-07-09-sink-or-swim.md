@@ -34,11 +34,11 @@ But it didn't work :(.
 
 ![hfs_metasploitfail.png]({{site.baseurl}}/assets/media/hfs_metasploitfail.png)
 
-In retrospect, the exploit didn't work because I didn't set the local IP to my VPN address. Instead of realizing that, I decided to take the Metasploit training wheels off. I had to use a custom exploit and even understand it potentially. I dug into many exploit but eventually found the ticket. Getting `39719.py` to work was hard.
+In retrospect, the exploit didn't work because I didn't set the local IP to my VPN address. Instead of realizing that, I decided to take the Metasploit training wheels off. I had to use a custom exploit and even understand it potentially. I dug into many exploit but eventually found the ticket: `39719.py`. Getting `39719.py` to work was hard.
 
 ![39719.py.png]({{site.baseurl}}/assets/media/sinkorswim/39719.py.png)
 
-The next day, a n00b like from work named Sam helped me pull off the exploit with the power of teamwork. We decoded the url-encoded VBS payload that `39719.py` injected into the site's unsanitized REGEX query and discovered it was attempting to to download nc.exe from an HTTP server.
+The next day, a n00b like me from work helped me pull off the exploit with the power of teamwork. Sam and I decoded the url-encoded VBS payload that `39719.py` injected into the site's unsanitized REGEX query and discovered it was attempting to to download nc.exe from an HTTP server.
 
 ![decodedVBS.png]({{site.baseurl}}/assets/media/sinkorswim/decodedVBS.png)
 
