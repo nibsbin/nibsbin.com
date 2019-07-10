@@ -9,7 +9,7 @@ tags:
   - Web
 subtitle: 'Mission failed, we''ll get ''em next time'
 ---
-I spent the last three days on one "easy" box called Optimum. This was because I lacked many hacker basics: didn't understand netcat, how to use binary or PoC exploits, or Msfvenom payloads for different PC architectures. To give an idea of how much I struggled and many things I tried, here's the folder I threw everything Optimum-related into. Note to self: work on folder organization.
+I spent the last three days on an "easy" box called Optimum To give an idea of how much I struggled and many things I tried, here's the folder I threw everything Optimum-related into. Note to self: work on folder organization.
 
 ![sinkorswim_messy_folder.png]({{site.baseurl}}/assets/media/sinkorswim_messy_folder.png)
 
