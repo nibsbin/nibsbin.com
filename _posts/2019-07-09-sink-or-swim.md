@@ -50,7 +50,7 @@ Rooting the machine through this shell turned out to be even more difficult. I d
 
 ![certutildownload.png]({{site.baseurl}}/assets/media/sinkorswim/certutildownload.png)
 
-It worked! I ran ```local_exploit_suggester``` in Metasploit but neither of the two results worked. I still don't know what to look for when enumerating a system so I desperately need these automated exploit suggesters. Fortunately, I found GDSSecurity\Windows-Exploit-Suggester which generated [suggested these vulnerabilities]({{site.baseurl}}/assets/media/sinkorswim/windows-exploit-suggester_results.txt) based on the target's systeminfo.
+It worked! I ran ```local_exploit_suggester``` in Metasploit but neither of the two results worked. I still don't know what to look for when enumerating a system so I desperately need these automated exploit suggesters. Fortunately, I found GDSSecurity\Windows-Exploit-Suggester which suggested [these vulnerabilities]({{site.baseurl}}/assets/media/sinkorswim/windows-exploit-suggester_results.txt) based on the target's systeminfo.
 
 Unfortunately, many of them were proof-of-concept. I spent several hours trying to get [Local Privilege Escalation (MS16-032) (PowerShell)](https://www.exploit-db.com/exploits/39719/) because I'm familiar with PowerShell, but did not succeed. On Monday evening, I gave up. All the tools and information were in front of me but I didn't want to "try harder" to figure out the solution myself.
 
