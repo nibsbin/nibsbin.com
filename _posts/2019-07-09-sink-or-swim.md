@@ -13,7 +13,7 @@ I spent the last three days on one "easy" box called Optimum. This was because I
 
 ![sinkorswim_messy_folder.png]({{site.baseurl}}/assets/media/sinkorswim_messy_folder.png)
 
-Yesterday, I finally rooted and looted this box for a chestful of experience. Here's what happened.
+Yesterday, I finally rooted and looted Optimum for a chestful of experience. Here's what happened.
 
 The nmap completed efficiently, discovered that only port 80 was open.
 
