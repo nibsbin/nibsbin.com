@@ -15,11 +15,11 @@ I spent the last three days on one "easy" box called Optimum. This was because I
 
 Yesterday, I finally rooted and looted Optimum for a chestful of XP. Here's what happened.
 
-The nmap completed efficiently, discovered that only port 80 was open.
+The nmap discovered that only port 80 was open.
 
 ![scan.png]({{site.baseurl}}/assets/media/sink_or_swim/scan.png)
 
-The webpage: 
+Webpage: 
 ![webpage.png]({{site.baseurl}}/assets/media/sinkorswim/webpage.png)
 
 The server hosts HTTPFileServer 2.3. Searchsploit showed the following vulnerabilities:
