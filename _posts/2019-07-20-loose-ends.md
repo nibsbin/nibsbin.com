@@ -11,7 +11,7 @@ tags:
 subtitle: 'no funny business'
 ---
 
-At 14:02 today, I received my PWK/OSCP course email. It contained a 400 page PDF, 800MB of videos, and packages to connect to the lab VPN. The first step was clear: use Nmap. It took a while...
+At 14:02 today, I received my PWK/OSCP course email. It contained a 400 page PDF, 800MB of videos, and a connection pack for the lab VPN. After connecting to the lab environment, the first step was clear: use Nmap. It took a while...
 
 ![]({{site.baseurl}}/assets/media/looseends/nmap_sweep.png)
 
