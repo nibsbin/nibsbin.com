@@ -122,4 +122,8 @@ Lucky us! Free root shell!
 
 ## Popcorn (Medium!)
 
+Popcorn was my first Medium solve! This morning, I logged in and saw it pop up with the default machine filter. It turned out to be a piece of cake after Bank! The scan was very similar:
+
+
+
 What my plan is
