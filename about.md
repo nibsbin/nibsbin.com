@@ -5,6 +5,6 @@ subtitle: I'm just a dude, playing a dude, disguised as another dude
 permalink: /about/
 published: true
 ---
-Call me JP. I like cyber and recently picked up hacking. My goal is to be PWK/OSCP certified by New Year's Day 2020.
+I like cyber and singing. My goal is to get PWK/OSCP certified by New Year's 2020.
 
-Fun fact about me: I lost 60 pounds to join the Air Force.
+Fun fact: I lost 60 pounds to join the Air Force. Contact me at ~~JPThicK9~~JPtheK9@gmail.com.
