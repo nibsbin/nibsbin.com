@@ -14,20 +14,20 @@ Like many video games, learning how to hack boxes is a progressive grind. The th
 ![htb_list.png]({{site.baseurl}}/assets/media/dragonborn/htb_list.png)
 
 ### Legacy
-My first solo attempt was an easy kill. I ran nmap and discovered that ports 139 and 445 open - it's probably a Windows device running SMB. 
+My first solo attempt was an easy kill. I ran Nmap and discovered that ports 139 and 445 open - it's probably a Windows device running SMB. 
 
 ![scan.png]({{site.baseurl}}/assets/media/dragonborn/scan.png)
 
-In the 24 AF Cyber Shoot, ms17_10 External Blue vulnerabilities were littered across the environment so I'm familiar with exploting this vulnerability. `exploit/windows/smb/ms17_010_psexec` in metasploit did the trick and gave me root access. Unfortunately, I forgot to take a screenshot of my work in my rush to take advantage of something I know. I'll try to be more conscious about documentation for future exploits.
+In the 24 AF Cyber Shoot, ms17_10 External Blue vulnerabilities were littered across the environment so I'm familiar with exploiting this vulnerability. `exploit/windows/smb/ms17_010_psexec` in Metasploit did the trick and gave me root access. Unfortunately, I forgot to take a screenshot of my work in my rush to take advantage of something I know. I'll try to be more conscious about documentation for future exploits.
 
 ### Devel
 This box taught me foundational lessons in web backdooring.
 
 ![]({{site.baseurl}}/assets/media/dragonborn/devel_scan.png)
 
-I played around with php backdoors in the Cyber Shoot but never got anyhwere. Devel gave me the opportunity to upload a reverse TCP shell through FTP.
+I played around with PHP backdoors in the Cyber Shoot but never got anywhere. Devel allowed me to upload a reverse TCP shell through FTP.
 
-`msfvenom`, Metasploit's `exploit/multi/handler`, and .aspx files were unfamiliar territory for me but [IppSec's walkthrough](https://www.youtube.com/watch?v=2LNyAbroZUk) guided me through smoothly.
+Msfvenom, Metasploit's `exploit/multi/handler`, and .aspx files were unfamiliar territory for me but [IppSec's walkthrough](https://www.youtube.com/watch?v=2LNyAbroZUk) guided me through smoothly.
 
 ### Beep
 So far, this is the most interesting box I can comprehend. Beep is an Elastix (PBX, email, faxing, etc.) server with a variety of attack surfaces exposed.
@@ -46,13 +46,13 @@ I found a variety of vulnerabilities that could apply to FreePBX 2.8.1.4 with Se
 
 ![beep_sslerror.png]({{site.baseurl}}/assets/media/dragonborn/beep_sslerror.png)
 
-Screw it, I turned to [IppSec's Beep walkthrough](https://www.youtube.com/watch?v=XJmBpOd__N8) to patch my knowledge gaps and accomplish that grind. The end result was a little too convenient.
+Screw it, I turned to [IppSec's Beep walkthrough](https://www.youtube.com/watch?v=XJmBpOd__N8) to patch my knowledge gaps and accomplish that grind. 
 
 ![beep_completed.png]({{site.baseurl}}/assets/media/dragonborn/beep_completed.png)
 
-`vtiger` revealed a page with cleartext passwords that happened to be reused for the root account. Still, I was satisfied with learning about Local File Inclusion vulnerabilities and gave myself an easy pass.
+The result was a little too convenient. Vtiger revealed a page with cleartext passwords that happened to be reused for the root account. Still, learning about LFI's was pretty neat so I gave myself an easy pat on the back.
 
-The video also went showed the source of vtiger's LFE. I've never done web development but the URL string fitting into the unsanitized PHP script clicked instantly. Even though I only used for the first exploit, I learned a lot from the entire video.
+The video also went showed the source of Vtiger's LFE. I've never done web development but the URL string fitting into the unsanitized PHP script clicked instantly. Even though I only used for the first exploit, I learned a lot from the entire video.
 
 ## Overall
-The grind has been very fruitful so far. I don't think the boxes will feel repetitive any time soon and extra practice is very welcome. Taking down these boxes feels very similar to the dragon battles in Skyrim: I scramble around button mashing, take down the target in stages, then absorb its essence after it dies. Hacking in real life is just like Hacking (and Slashing) in Skyrim, with a similarly vast world and sophisticated but intuitive battle mechanics. The graphics are so much worse though, so I'll give it 4/7.
+The grind has been very fruitful so far. I don't think the boxes will feel repetitive any time soon and extra practice is very welcome. Taking down these boxes feels very similar to the dragon battles in Skyrim: I scramble around button mashing, take down the target in stages, then absorb its essence after it dies. Hacking in real life is just like Hacking (and Slashing) in Skyrim, with a similarly vast world and sophisticated but intuitive battle mechanics. The graphics are retro af. I'll give it 5/7.
