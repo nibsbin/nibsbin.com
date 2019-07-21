@@ -11,13 +11,13 @@ subtitle: 'Mission failed, we''ll get ''em next time'
 ---
 I spent the last three days on an "easy" box called Optimum To give an idea of how much I struggled, here's the folder I threw everything Optimum-related into. Note to self: work on folder organization.
 
-![sinkorswim_messy_folder.png]({{site.baseurl}}/assets/media/sinkorswim_messy_folder.png)
+![sinkorswim_messy_folder.png]({{site.baseurl}}/assets/media/sinkorswim/messy_folder.png)
 
 Yesterday, I finally rooted and looted Optimum for a chestful of XP. Here's what happened.
 
 The nmap discovered that only port 80 was open.
 
-![scan.png]({{site.baseurl}}/assets/media/sink_or_swim/scan.png)
+![scan.png]({{site.baseurl}}/assets/media/sinkorswim/scan.png)
 
 Webpage: 
 ![webpage.png]({{site.baseurl}}/assets/media/sinkorswim/webpage.png)
@@ -32,7 +32,7 @@ Score! An exploit existed in Metasploit.
 
 But it didn't work :(. 
 
-![hfs_metasploitfail.png]({{site.baseurl}}/assets/media/hfs_metasploitfail.png)
+![hfs_metasploitfail.png]({{site.baseurl}}/assets/media/sinkorswim/hfs_metasploitfail.png)
 
 In retrospect, the exploit didn't work because I didn't set the local IP to my VPN address. Instead of realizing that, I decided to take the Metasploit training wheels off. I had to use a custom exploit and even understand it potentially. I dug into many exploit but eventually found the ticket: `39719.py`. Getting `39719.py` to work was hard.
 
