@@ -1,7 +1,7 @@
 ---
 layout: post
 date: '2019-07-20 07:56 -1000'
-published: true
+published: false
 title: Loose Ends
 tags:
   - OSCP
