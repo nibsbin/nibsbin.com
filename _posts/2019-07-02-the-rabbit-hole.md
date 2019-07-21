@@ -17,13 +17,13 @@ I attempted to mine Hack The Box's website for IPs to scan. I saved the machine 
 
 ![An early attempt to mine target IPs]({{site.baseurl}}/assets/media/therabbithole/early_machinelist_grep.png) 
 
-Easy enuff. But what if one of the machines' change? Then all that time spent scanning would be wasted without correlating it to a live target. I needed way to link the IP back its name on the website. Unfortunately, Grep does not like HTML. I explored Sed and followed [this guide](http://www.grymoire.com/Unix/Sed.html)) halfway before attemptisng to use Sed for extracting the machine name and IP from the downloaded html file.
+Easy enuff. But what if one of the machines' change? Then all that time spent scanning would be wasted without correlating it to a live target. I needed a way to link the IP back its name on the website. Unfortunately, Grep does not like HTML. I explored Sed and followed [this guide](http://www.grymoire.com/Unix/Sed.html)) halfway before attempting to use Sed for extracting the machine name and IP from the downloaded HTML file.
 
 It turned into something of a clusterfk.
 
 ![]({{site.baseurl}}/assets/media/therabbithole/playing_with_sed.png)
 
-So I tried awk but quickily noped out on this route.
+So I tried awk but quickly noped out on this route.
 
 ![]({{site.baseurl}}/assets/media/therabbithole/playing_with_awk.png)
 
