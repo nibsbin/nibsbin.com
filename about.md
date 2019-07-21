@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About
-subtitle: Just who the hell you think I am?
+subtitle: I'm just a dude, playing a dude, disguised as another dude
 permalink: /about/
 published: true
 ---
