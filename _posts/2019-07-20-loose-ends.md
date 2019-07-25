@@ -1,7 +1,7 @@
 ---
 layout: post
 date: '2019-07-20 07:56 -1000'
-published: false
+published: true
 title: Loose Ends
 tags:
   - OSCP
@@ -122,8 +122,64 @@ Lucky us! Free root shell!
 
 ## Popcorn (Medium!)
 
-Popcorn was my first Medium solve! This morning, I logged in and saw it pop up with the default machine filter. It turned out to be a piece of cake after Bank! The scan was very similar:
+Popcorn was my first Medium solve! This morning, 3 hours before my OSCP course start, I logged into HTB and saw Popcorn pop up with the default machine filter. I usually filter for Incomplete Easy boxes but Popcorn turned out to be a piece of cake!
 
+I have a process now for every new box I tackle. Set up box folder:
 
+![]({{site.baseurl}}/assets/media/looseends/popcorn_newbox.png)
 
-What my plan is
+Run nmap (don't have screenshots but it was similar to Bank). Then Dirbuster with some interesting results.
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_dirbusterroot.png)
+
+And found a neat Torrent Hoster site in /torrent:
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_torrenthosterindex.png)
+
+Dirbusting this directory...
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_dirbustertorrent.png)
+
+My first thought for a PHP site is 'can I upload and execute a PHP file?' [Turns out yes](https://www.exploit-db.com/exploits/11746)! I booted up Burp and tried:
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_burp.png)
+
+Accessed denied :(. I spent a while tinkering with PHP uploads until I went back to the front page and, you guessed it... signed up for an account. Then `upload.php` worked.
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_uploadtorrentsuccess.png)
+
+But I couldn't upload anything except actual torrent files. I tried messing around with a legitimate .torrent file's exif data to potentially run remote code but didn't get anywhere with that. Changing the content-type also didn't provide fruits because the website probably validates file content.
+
+I got kind of stuck here. Learned a lot about basic file upload exploit strategies but nothing that worked.
+
+[Clue](https://www.google.com/search?q=popcorn+walkthrough&oq=popcorn+walkthrough&aqs=chrome..69i57j0l5.3737j1j7&sourceid=chrome&ie=UTF-8): Upload malicious file through the torrent's Submit Screenshot feature.
+
+Interestingly, editting the torrent's website profile exposed another upload feature for its screenshot:
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_submitscreenshot.png)
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_submitscreenshotburp.png)
+
+It worked! I got Msfvenom PHP code onto the server then found its path by _refreshing to see the new screenshot_.
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_msfvenomphp.png)
+
+Conveniently, Popcorn hosted a `/rename/` page that offered directions on how to rename local files :P. I followed it.
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_renaming.png)
+
+We're in boiiiissss
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_metsessionopen.png)
+
+I couldn't find any exploitable SETUID files so I started trying stuff from Exploit DB that might work. I got lucky with 15285.c.
+
+![]({{site.baseurl}}/assets/media/looseends/popcorn_run15285.png)
+
+Popcorn was awesome because it showed that I was getting e1337er; it built on Bank and heavily reinforced my PHP and Linux. I'm proud to have this Medium box in my trophy drawer.
+
+------------------------
+
+_Note: Picking up this blog post after four days of OSCP. Writing about a past event relative to a past moment in present tense for continuity is weird._
+
+My plan for OSCP is to prioritize balance. If I keep my room clean, body fueled, and mind clear, I'll be able to absorb all the hard trying by just throwing hours into the course material. Happy hack1ng.
