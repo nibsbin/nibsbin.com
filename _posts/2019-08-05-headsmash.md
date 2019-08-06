@@ -15,10 +15,10 @@ I've actually been overdosing on internet and I'm still not sick of it. OSCP is 
 
 As always, I suffer from rabbit chasing, get incredibly obsessed with certain boxes; this disrupts my balance and completion strategy. In fact, I haven't done a single course exercise yet (but I did read the PDF's preamble on my phone :D). My goal isn't to show certain boxes who's boss with copious volumes of Googling that border on insanity. I need to learn efficient penetration testing practices and pass the PWK/OSCP exam. So I'm redirecting.
 
-Today and tomorrow are my documentation days. I'm writing up every completed box and possibly re-exploiting them for screenshots/review. After wrapping up those boxes, I am tackling the course guide like finals week on night shift: clock in and out of work, gym, homework, sleep. From now on, I'm not going to rush into Chopin's Fantasie Impromptu before I know all my scales. Even though banging my head on rocks is fun.
+Today and tomorrow are my documentation days. I'm writing up every completed box and possibly re-exploiting them for screenshots/review. After wrapping up those boxes, I am tackling the course guide like finals week on night shift: clock in and out of work, gym, homework, sleep. From now on, I'm not going to rush into Chopin's Fantasie Impromptu before I know all my scales so that I tackle boxes with a solid foundation to research/enumerate/exploit with. Even though senselessly banging my head against rocks is fun.
 
 By the way, I literally banged my head on a rock last last Friday. They should call the beach 'Spikey Deathtrap Plains' instead of 'White Plains'.
 
 ![]({{site.baseurl}}/assets/media/headsmash/scar.jpg)
 
-But hey - if you think my scar is bad, go look at the rock.
+But hey - if you think my scar is bad, go look at the rock's.
