@@ -35,7 +35,7 @@ During orientation for WGU, I filled out a time management form to help plan my 
 
 I've already consumed 25% of my life - over 12,000 hours were wasted in video games. On top of that, each week is worth less than I need it to be? What the actual fuck?
 
-###Life
+### Life
 
 At the moment, these thought-pieces have the most influence on me.
 * ***The Subtle Art of Not Giving a F\*ck* by Mark Manson:** Mark showed me how to not be a sycophantic, dependent worm.
