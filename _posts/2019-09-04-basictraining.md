@@ -48,6 +48,6 @@ The Air Force is an institution I can no longer fully invest my identity in. Bec
 
 I Sparknoted some of Kierkegard's ideas and they inspire me to pursue faith in psychology. I want to achieve my human destiny - embrace despair and cure myself of it - self-actualize. To me, this means uniting the finite (what I am) with the infinite (what I want to be) and ego (what I think I am). Maybe this is what Bhudda did with days of endless meditation - I don't know. I do know that all three components of my "self" are dynamic. By developing physical/emotional strength, pursuing career goals, and introspecting daily, I'm going to align myself and maybe live in peace? Die in peace?
 
-If I find the time, I'm going to start putting my philosophical thoughts in separate, categorized posts. I have traumatic ideas and putting them on paper is therapeutic.
+If I find the time, I'm going to start putting my philosophical thoughts in separate, categorized posts. Some of my ideas are traumatic and putting them on paper is therapeutic.
 
 E.g. death is change to an irreversible state (what was can never exist again), and we change every day. By the time we die of old age, the person who loved, grew and accomplished throughout our lives is already mostly dead. Achilles' death was a blessing: he died a rose at full bloom without the curse of eternal withering.
