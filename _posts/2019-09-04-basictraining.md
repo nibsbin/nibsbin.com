@@ -7,7 +7,7 @@ tags:
   - OSCP
   - Lifestyle
   - Workflow
-subtitle: 'Slow is smooth and smooth is fast.'
+subtitle: 'I've consumed 25% of my life.'
 ---
 How has an entire month passed since my last post? I'm about to unload my diary.
 
