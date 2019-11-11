@@ -7,7 +7,7 @@ tags:
   - OSCP
   - Lifestyle
   - Workflow
-subtitle: 'I've consumed 25% of my life.'
+subtitle: 'It is the time you have wasted for your rose that makes your rose so important.'
 ---
 How has an entire month passed since my last post? I'm about to unload my diary.
 
