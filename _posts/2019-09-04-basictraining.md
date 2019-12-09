@@ -38,7 +38,7 @@ I've already consumed 25% of my life - over 12,000 hours were wasted in video ga
 ### Life
 
 At the moment, these thought-pieces have the most influence on me.
-* ***The Subtle Art of Not Giving a F\*ck* by Mark Manson:** Mark showed me how to not be a sycophantic, dependent worm.
+* ***The Subtle Art of Not Giving a F\*ck* by Mark Manson:** Mark showed me how to not be a sycophantic worm.
 * ***Atomic Attraction: The Psychology of Attraction* by Christopher Canwell:** A fundamentally sexist perspective on being a man. I love civil rights and social justice, but this book lifted a veil of repression. I bought this audiobook to get girls, but it gave me stark consciousness about my mindset, confidence, and appearance.
 * ***Denial of Death* by Ernest Becker:** I picked this book up because Mark talked about it in TSAoNGaF. I'm still working my way through the book and processing the ideas but psychology interests me deeply.
 
