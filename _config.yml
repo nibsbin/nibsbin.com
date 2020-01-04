@@ -1,13 +1,13 @@
 # Site settings
 title: JP
 description: >
-  John writes about his noob to pro journey: learning Kali Linux for the PWK/OSCP certification.
+  SnpM writes about his noob to pro journey: learning Kali Linux for the PWK/OSCP certification.
 
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "http://hitchhiker.ma" # the base hostname & protocol for your site
 
 author:
-  fullname: John Pan
+  fullname: SnpM
   github: SnpM
   linkedin: https://www.linkedin.com/in/jpthek9/
   # disqus: your_disqus_forum_shortname
