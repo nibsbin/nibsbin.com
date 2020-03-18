@@ -84,6 +84,7 @@ PLATFORMS
   x64-mingw32
 
 DEPENDENCIES
+  jekyll (~> 3.8)
   jekyll-admin
 
 BUNDLED WITH
