@@ -11,6 +11,8 @@ I also love building things. I dropped out of high school to make video games--c
 
 I started this blog in 2019 to document my OSCP journey. Reading those old posts in 2026 has me cringing and laughing. I'm going to keep writing about random stuff probably related to software, hacking, or faith. Please enjoy!
 
+<br>
+
 <ul class="list-posts">
     {% for post in site.posts %}
         <li class="post-teaser">

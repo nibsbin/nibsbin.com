@@ -1,7 +1,7 @@
 # Site settings
-title: nibs' blog
+title: nibs
 description: >
-  Nibs writes building, hacking, and lifing.
+  Nibs writes about building, hacking, and lifing.
 
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://nibsbin.com" # the base hostname & protocol for your site
