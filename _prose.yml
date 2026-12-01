@@ -39,8 +39,8 @@ prose:
           options:
             - name: oscp
               value: OSCP
-            - name: programming-scripting
-              value: Programming-Scripting
+            - name: programming
+              value: Programming
             - name: exploit
               value: Exploit
             - name: web

@@ -1,18 +1,19 @@
 # Site settings
-title: JP
+title: nibs' blog
 description: >
-  SnpM writes about his noob to pro journey: learning Kali Linux for the PWK/OSCP certification.
+  Nibs writes building, hacking, and lifing.
 
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://hitchhiker.ma" # the base hostname & protocol for your site
+url: "https://nibsbin.com" # the base hostname & protocol for your site
 
 author:
-  fullname: SnpM
-  github: SnpM
-  linkedin: https://www.linkedin.com/in/jpthek9/
-  # disqus: your_disqus_forum_shortname
+  fullname: Nibs
+  github: nibsbin
+  linkedin: https://www.linkedin.com/in/nibsbin/
 
 # google_analytics: 'UA-XXXXXXXX-X'
+
+
 
 # Syntax highlighting
 highlightstyle: ''
@@ -24,5 +25,9 @@ exclude: ["README.md", "README.html"]
 # Build settings
 highlighter: null
 markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
 
 #theme: jekyll-theme-tactile

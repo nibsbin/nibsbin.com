@@ -1,0 +1,23 @@
+---
+layout: page
+title: 
+sitemap:
+  priority: 0.9
+---
+
+Hi, I'm John. When I was younger, my faith fell into rocky soil. God used the wilderness of addiction to plant those seeds deeper. I try to live for Him now.
+
+I also love building things. I dropped out of high school to make video games--cobbling together Stack Overflow code into the [Lockstep Framework](https://github.com/nibsbin/LockstepFramework). As an enlisted Airman, I modernized IT across 12 bases by writing a suite of PowerShell scripts. At the Air Force Academy, I made the art behind [birdorbs.com](https://birdorbs.com) in Dr. Hadfield's class. My main project is currently [Quillmark](https://github.com/birdorbs/quillmark). It supports 63k warfighters on the Air Force's enterprise document platform, [Airmark](https://airmark.omni.af.mil).
+
+I started this blog in 2019 to document my OSCP journey. Reading those old posts in 2026 has me cringing and laughing. I'm going to keep writing about random stuff probably related to software, hacking, or faith. Please enjoy!
+
+<ul class="list-posts">
+    {% for post in site.posts %}
+        <li class="post-teaser">
+            <a href="{{ post.url | prepend: site.baseurl }}">
+                <span class="post-teaser__title">{{ post.title }}</span>
+                <span class="post-teaser__date">{{ post.date | date: "%d %B %Y" }}</span>
+            </a>
+        </li>
+    {% endfor %}
+</ul>

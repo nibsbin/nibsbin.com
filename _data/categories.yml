@@ -1,8 +1,8 @@
 - slug: oscp
   name: OSCP
 
-- slug: programming-scripting
-  name: Programming-scripting
+- slug: programming
+  name: Programming
   
 - slug: exploit
   name: Exploit
