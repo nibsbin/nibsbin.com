@@ -1,0 +1,36 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://nibsbin.com/#person",
+      "name": "John Pan",
+      "alternateName": "Nibs",
+      "url": "https://nibsbin.com",
+      "jobTitle": "Software developer and U.S. Air Force officer",
+      "description": "Software developer and active duty U.S. Air Force officer. Creator of Quillmark.",
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "United States Air Force Academy"},
+        {"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University"}
+      ],
+      "knowsAbout": ["Software development", "Document automation", "Typst", "Offensive security"],
+      "sameAs": [
+        "https://github.com/nibsbin",
+        "https://www.linkedin.com/in/nibsbin/"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://quillmark.dev/#software",
+      "name": "Quillmark",
+      "description": "Open-source document framework that renders Markdown into PDF and Word through Typst templates.",
+      "url": "https://quillmark.dev",
+      "codeRepository": "https://github.com/birdorbs/quillmark",
+      "programmingLanguage": "Rust",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": {"@id": "https://nibsbin.com/#person"}
+    }
+  ]
+}
+</script>
